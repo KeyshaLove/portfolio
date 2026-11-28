@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-28T12:00:01Z",
+  "updated": "2026-11-28T21:06:00Z",
   "items": [
     {
-      "teams": "Mainz 05 vs. Union Berlin",
-      "match": "Bundesliga · Sa., 15:30",
-      "quote": "Über 2,5 Tore  1.65"
+      "teams": "Stuttgart vs. Frankfurt",
+      "match": "Bundesliga · Sa., 18:30",
+      "quote": "Über 2,5 Tore  1.68"
     },
     {
-      "teams": "HSV vs. FC Bayern",
-      "match": "Bundesliga · Sa., 15:30",
-      "quote": "Sieg HSV  2.24"
+      "teams": "Freiburg vs. RB Leipzig",
+      "match": "Bundesliga · So., 15:30",
+      "quote": "Beide treffen  1.80"
     },
     {
-      "teams": "1. FC Koeln vs. Elversberg",
-      "match": "Bundesliga · Sa., 15:30",
-      "quote": "Über 2,5 Tore  1.82"
+      "teams": "Hoffenheim vs. Augsburg",
+      "match": "Bundesliga · So., 17:30",
+      "quote": "Beide treffen  1.88"
     },
     {
-      "teams": "Paderborn vs. Schalke",
-      "match": "Bundesliga · Sa., 15:30",
-      "quote": "Beide treffen  1.71"
+      "teams": "Dortmund vs. Leverkusen",
+      "match": "Bundesliga · So., 19:30",
+      "quote": "Sieg BVB  1.99"
     }
   ]
 }
