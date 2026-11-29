@@ -1,11 +1,6 @@
 {
-  "updated": "2026-11-28T21:06:00Z",
+  "updated": "2026-11-29T12:13:43Z",
   "items": [
-    {
-      "teams": "Stuttgart vs. Frankfurt",
-      "match": "Bundesliga · Sa., 18:30",
-      "quote": "Über 2,5 Tore  1.68"
-    },
     {
       "teams": "Freiburg vs. RB Leipzig",
       "match": "Bundesliga · So., 15:30",
@@ -20,6 +15,11 @@
       "teams": "Dortmund vs. Leverkusen",
       "match": "Bundesliga · So., 19:30",
       "quote": "Sieg BVB  1.99"
+    },
+    {
+      "teams": "FC Bayern vs. Paderborn",
+      "match": "Bundesliga · Fr., 20:30",
+      "quote": "Sieg FCB  2.13"
     }
   ]
 }
