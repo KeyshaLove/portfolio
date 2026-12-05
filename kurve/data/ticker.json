@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-04T21:31:18Z",
+  "updated": "2026-12-05T12:17:08Z",
   "items": [
-    {
-      "teams": "FC Bayern vs. Paderborn",
-      "match": "Bundesliga · Fr., 20:30",
-      "quote": "Sieg FCB  2.13"
-    },
     {
       "teams": "RB Leipzig vs. Mainz 05",
       "match": "Bundesliga · Sa., 15:30",
@@ -20,6 +15,11 @@
       "teams": "Freiburg vs. Hoffenheim",
       "match": "Bundesliga · Sa., 15:30",
       "quote": "Beide treffen  1.79"
+    },
+    {
+      "teams": "Augsburg vs. 1. FC Koeln",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  1.86"
     }
   ]
 }
