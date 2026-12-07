@@ -1,16 +1,6 @@
 {
-  "updated": "2026-12-06T21:23:06Z",
+  "updated": "2026-12-07T13:52:22Z",
   "items": [
-    {
-      "teams": "Schalke vs. Dortmund",
-      "match": "Bundesliga · So., 15:30",
-      "quote": "Sieg S04  2.53"
-    },
-    {
-      "teams": "Elversberg vs. Stuttgart",
-      "match": "Bundesliga · So., 17:30",
-      "quote": "Über 2,5 Tore  1.75"
-    },
     {
       "teams": "HSV vs. Schalke",
       "match": "Bundesliga · Fr., 20:30",
@@ -20,6 +10,16 @@
       "teams": "Dortmund vs. Augsburg",
       "match": "Bundesliga · Sa., 15:30",
       "quote": "Beide treffen  1.86"
+    },
+    {
+      "teams": "Stuttgart vs. Union Berlin",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Sieg VFB  2.27"
+    },
+    {
+      "teams": "1. FC Koeln vs. RB Leipzig",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  1.98"
     }
   ]
 }
