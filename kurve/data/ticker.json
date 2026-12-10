@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:01:45Z",
+  "updated": "2026-12-10T04:19:53Z",
   "items": [
     {
       "teams": "HSV vs. Schalke",
@@ -12,14 +12,14 @@
       "quote": "Beide treffen  1.86"
     },
     {
-      "teams": "1. FC Koeln vs. RB Leipzig",
-      "match": "Bundesliga · Sa., 15:30",
-      "quote": "Beide treffen  1.98"
-    },
-    {
       "teams": "Stuttgart vs. Union Berlin",
       "match": "Bundesliga · Sa., 15:30",
       "quote": "Sieg VFB  2.27"
+    },
+    {
+      "teams": "1. FC Koeln vs. RB Leipzig",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  1.98"
     }
   ]
 }
