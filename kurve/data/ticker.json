@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-12T18:35:19Z",
+  "updated": "2026-12-13T05:17:02Z",
   "items": [
-    {
-      "teams": "Gladbach vs. Frankfurt",
-      "match": "Bundesliga · Sa., 18:30",
-      "quote": "Über 2,5 Tore  1.92"
-    },
     {
       "teams": "Mainz 05 vs. Freiburg",
       "match": "Bundesliga · So., 15:30",
@@ -20,6 +15,11 @@
       "teams": "Werder Bremen vs. Leverkusen",
       "match": "Bundesliga · So., 19:30",
       "quote": "Beide treffen  1.77"
+    },
+    {
+      "teams": "FC Bayern vs. Werder Bremen",
+      "match": "Bundesliga · Fr., 20:30",
+      "quote": "Sieg FCB  2.06"
     }
   ]
 }
