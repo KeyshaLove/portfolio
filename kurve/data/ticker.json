@@ -1,11 +1,6 @@
 {
-  "updated": "2026-12-18T18:12:54Z",
+  "updated": "2026-12-19T09:27:11Z",
   "items": [
-    {
-      "teams": "FC Bayern vs. Werder Bremen",
-      "match": "Bundesliga · Fr., 20:30",
-      "quote": "Sieg FCB  2.06"
-    },
     {
       "teams": "Leverkusen vs. Frankfurt",
       "match": "Bundesliga · Sa., 15:30",
@@ -20,6 +15,11 @@
       "teams": "Mainz 05 vs. 1. FC Koeln",
       "match": "Bundesliga · Sa., 15:30",
       "quote": "Über 2,5 Tore  1.90"
+    },
+    {
+      "teams": "Elversberg vs. HSV",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  2.06"
     }
   ]
 }
