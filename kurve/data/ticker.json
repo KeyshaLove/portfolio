@@ -1,24 +1,24 @@
 {
-  "updated": "2026-12-20T17:51:16Z",
+  "updated": "2026-12-21T10:55:05Z",
   "items": [
-    {
-      "teams": "Freiburg vs. Stuttgart",
-      "match": "Bundesliga · So., 15:30",
-      "quote": "Beide treffen  1.81"
-    },
-    {
-      "teams": "Union Berlin vs. Hoffenheim",
-      "match": "Bundesliga · So., 17:30",
-      "quote": "Beide treffen  1.72"
-    },
-    {
-      "teams": "Schalke vs. Gladbach",
-      "match": "Bundesliga · So., 19:30",
-      "quote": "Sieg S04  2.15"
-    },
     {
       "teams": "Dortmund vs. Mainz 05",
       "match": "Bundesliga · Fr., 20:30",
+      "quote": "Über 2,5 Tore  1.64"
+    },
+    {
+      "teams": "Stuttgart vs. Augsburg",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  1.71"
+    },
+    {
+      "teams": "Hoffenheim vs. Elversberg",
+      "match": "Bundesliga · Sa., 15:30",
+      "quote": "Beide treffen  1.74"
+    },
+    {
+      "teams": "Frankfurt vs. Schalke",
+      "match": "Bundesliga · Sa., 15:30",
       "quote": "Über 2,5 Tore  1.64"
     }
   ]
